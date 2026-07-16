@@ -1,0 +1,7 @@
+U2,manager,pass,PRIVILEGED
+U3,john,pass123,ACTIVE
+U4,saaho,saaho,ACTIVE
+U5,mike,pass123,ACTIVE
+U1,admin,admin,ADMIN
+U215,ram,ram,ACTIVE
+U58,vijay,vijay,ACTIVE

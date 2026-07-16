@@ -1,0 +1,2 @@
+T1,Standard Row A-F,12.50
+T2,Luxury VIP Recline,25.00

@@ -1,0 +1,71 @@
+M3,The Dark Knight,Action,9.0
+M6,Schindlers List,Biography,9.0
+M7,The Lord of the Rings: Return of the King,Fantasy,8.9
+M8,Pulp Fiction,Crime,8.9
+M9,The Lord of the Rings: Fellowship of the Ring,Fantasy,8.9
+M10,The Good the Bad and the Ugly,Western,8.8
+M11,Forrest Gump,Drama,8.8
+M12,Fight Club,Drama,8.8
+M13,Inception,Sci-Fi,8.8
+M16,The Matrix,Sci-Fi,8.7
+M18,One Flew Over the Cuckoos Nest,Drama,8.7
+M19,Se7en,Mystery,8.6
+M20,Seven Samurai,Action,8.6
+M21,Interstellar,Sci-Fi,8.7
+M22,The Silence of the Lambs,Thriller,8.6
+M23,City of God,Crime,8.6
+M24,Saving Private Ryan,War,8.6
+M25,Life Is Beautiful,Comedy,8.6
+M26,The Green Mile,Drama,8.6
+M27,Terminator 2: Judgment Day,Action,8.6
+M28,Star Wars: Episode IV - A New Hope,Action,8.6
+M29,Spirited Away,Animation,8.6
+M30,Gladiator,Action,8.5
+M31,Leon: The Professional,Action,8.5
+M33,The Lion King,Animation,8.5
+M34,The Usual Suspects,Crime,8.5
+M35,The Departed,Crime,8.5
+M36,Whiplash,Drama,8.5
+M37,The Prestige,Mystery,8.5
+M38,Django Unchained,Western,8.4
+M39,Back to the Future,Adventure,8.5
+M40,Memento,Mystery,8.4
+M3,The Dark Knight,Action,9.0
+M6,Schindlers List,Biography,9.0
+M7,The Lord of the Rings: Return of the King,Fantasy,8.9
+M8,Pulp Fiction,Crime,8.9
+M9,The Lord of the Rings: Fellowship of the Ring,Fantasy,8.9
+M10,The Good the Bad and the Ugly,Western,8.8
+M11,Forrest Gump,Drama,8.8
+M12,Fight Club,Drama,8.8
+M13,Inception,Sci-Fi,8.8
+M16,The Matrix,Sci-Fi,8.7
+M18,One Flew Over the Cuckoos Nest,Drama,8.7
+M19,Se7en,Mystery,8.6
+M20,Seven Samurai,Action,8.6
+M21,Interstellar,Sci-Fi,8.7
+M22,The Silence of the Lambs,Thriller,8.6
+M24,Saving Private Ryan,War,8.6
+M25,Life Is Beautiful,Comedy,8.6
+M26,The Green Mile,Drama,8.6
+M27,Terminator 2: Judgment Day,Action,8.6
+M28,Star Wars: Episode IV - A New Hope,Action,8.6
+M29,Spirited Away,Animation,8.6
+M30,Gladiator,Action,8.5
+M31,Leon: The Professional,Action,8.5
+M33,The Lion King,Animation,8.5
+M34,The Usual Suspects,Crime,8.5
+M35,The Departed,Crime,8.5
+M36,Whiplash,Drama,8.5
+M37,The Prestige,Mystery,8.5
+M38,Django Unchained,Western,8.4
+M39,Back to the Future,Adventure,8.5
+M40,Memento,Mystery,8.4
+M32,Parasit,Thriller,8.5
+M1,The Shawshank Redemption,Drama,9.3
+M2,The Godfather,Crime,9.2
+M5,Saaho,Action,9.8
+M4,OG,Action , Drama,9.0
+M14,Bahubali,Historical , Action,9.3
+M15,Leo,Action,8.9
+M17,Master,Drama,8.8
