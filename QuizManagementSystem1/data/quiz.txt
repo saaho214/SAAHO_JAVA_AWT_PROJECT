@@ -1,0 +1,40 @@
+Which is a low-level language?|C|Java|Python|HTML|C|C
+What is the size of an int in C?|1 byte|2 bytes|4 bytes|8 bytes|4 bytes|C
+Which symbol is used for comments in C?|//|#|'|--|//|C
+What is a pointer in C?|Variable|Function|Memory Address|Object|Memory Address|C
+Which header file is used for I/O in C?|stdio.h|math.h|string.h|stdlib.h|stdio.h|C
+What is the return type of main() in C?|void|int|float|char|int|C
+Which keyword is used to stop a loop in C?|stop|break|exit|end|break|C
+What is the default value of a local variable in C?|0|1|Garbage|Null|Garbage|C
+Which operator is used for address of?|*|&|%|$|&|C
+What is the size of char in C?|1 byte|2 bytes|4 bytes|8 bytes|1 byte|C
+Which operator is used for dynamic memory in C++?|malloc|calloc|new|alloc|new|C++
+What is the main feature of OOP in C++?|Inheritance|Functions|Arrays|Pointers|Inheritance|C++
+Which symbol is used for scope resolution?|::|:|..|->|::|C++
+What is a destructor in C++?|Starts with ~|Starts with _|Starts with $|None|Starts with ~|C++
+What is the size of bool in C++?|1 byte|2 bytes|4 bytes|8 bytes|1 byte|C++
+Which keyword is used to make a function inline?|inline|static|const|virtual|inline|C++
+Which is an OOP concept in C++?|Encapsulation|Variable|Printf|Include|Encapsulation|C++
+What is the default access modifier in C++ class?|Public|Private|Protected|Friend|Private|C++
+Which header is for streams in C++?|iostream|stdio|conio|math|iostream|C++
+What is the keyword for constant in C++?|final|const|fixed|static|const|C++
+What is the size of int in Java?|2 bytes|4 bytes|8 bytes|16 bytes|4 bytes|Java
+Which keyword inherits a class in Java?|implements|inherits|extends|super|extends|Java
+Which is the superclass of all classes in Java?|Object|Main|System|Class|Object|Java
+What is the entry point method in Java?|start()|run()|main()|init()|main()|Java
+Which keyword prevents inheritance in Java?|static|final|private|protected|final|Java
+What is the default value of boolean in Java?|True|False|0|Null|False|Java
+Which package contains Scanner class?|java.util|java.io|java.lang|java.net|java.util|Java
+Which is a primitive type in Java?|String|Integer|int|Array|int|Java
+Which operator is used to create an object?|new|create|instance|make|new|Java
+What is the interface for collections?|List|Set|Map|All of these|All of these|Java
+Which keyword defines a function in Python?|fun|func|define|def|def|Python
+Which data type is immutable in Python?|List|Dict|Tuple|Set|Tuple|Python
+What is the output of 2**3 in Python?|6|8|9|10|8|Python
+Which symbol is used for comments in Python?|//|/*|#|--|#|Python
+What is the result of 10 // 3?|3.33|3|4|0|3|Python
+Which is used to handle exceptions?|try-catch|try-except|begin-end|if-else|try-except|Python
+What is the extension of Python file?|.py|.java|.c|.cpp|.py|Python
+Which is a mutable type in Python?|Tuple|List|String|Integer|List|Python
+Which function gets length in Python?|size()|len()|count()|length()|len()|Python
+Which operator is exponent in Python?|**|^|*|&&|**|Python

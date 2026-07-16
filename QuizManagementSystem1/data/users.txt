@@ -1,0 +1,24 @@
+saaho|saaho|USER|saaho|saaho@gmail.com
+admin|admin|ADMIN|admin|admin@gmail.com
+ram|ram|USER|ram|ram@gmail.com
+alice|alice123|USER|Alice Johnson|alice@example.com
+bob|bob123|USER|Bob Smith|bob@example.com
+charlie|charlie123|USER|Charlie Brown|charlie@example.com
+diana|diana123|USER|Diana Prince|diana@example.com
+evan|evan123|USER|Evan Wright|evan@example.com
+fiona|fiona123|USER|Fiona Glenanne|fiona@example.com
+george|george123|USER|George Miller|george@example.com
+hannah|hannah123|USER|Hannah Abbott|hannah@example.com
+ian|ian123|USER|Ian Malcolm|ian@example.com
+jane|jane123|USER|Jane Doe|jane@example.com
+kevin|kevin123|USER|Kevin Hart|kevin@example.com
+laura|laura123|USER|Laura Palmer|laura@example.com
+mike|mike123|USER|Mike Ross|mike@example.com
+nina|nina123|USER|Nina Simone|nina@example.com
+oscar|oscar123|USER|Oscar Isaac|oscar@example.com
+peter|peter123|USER|Peter Parker|peter@example.com
+quinn|quinn123|USER|Quinn Fabray|quinn@example.com
+riley|riley123|USER|Riley Reid|riley@example.com
+sam|sam123|USER|Sam Wilson|sam@example.com
+tina|tina123|USER|Tina Fey|tina@example.com
+saaho|saaho|USER|saaho|saaho@gmail.com

@@ -1,0 +1,3 @@
+admin admin,Admin,admin
+Bob Jones,Manager,manager
+Charlie Brown,Waiter,waiter

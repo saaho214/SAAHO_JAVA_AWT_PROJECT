@@ -1,0 +1,40 @@
+Toyota Corolla,1,Car,50.0,Available
+BMW X5,2,SUV,120.0,Rented
+Honda Civic,3,Car,60.0,Available
+Mercedes C Class,4,Car,150.0,Available
+Audi A4,5,Car,130.0,Rented
+Tesla Model 3,6,Electric,140.0,Available
+Ford Mustang,7,Sports Car,200.0,Rented
+Toyota Fortuner,8,SUV,110.0,Available
+Hyundai Creta,9,SUV,80.0,Available
+Kia Seltos,10,SUV,75.0,Rented
+Volkswagen Polo,11,Car,45.0,Available
+Maruti Swift,12,Car,40.0,Available
+Maruti Baleno,13,Car,55.0,Rented
+Honda City,14,Car,70.0,Available
+Tata Nexon,15,SUV,65.0,Available
+Tata Harrier,16,SUV,95.0,Rented
+Jeep Compass,17,SUV,125.0,Available
+Range Rover Evoque,18,SUV,250.0,Rented
+BMW 3 Series,19,Car,160.0,Available
+Audi Q5,20,SUV,180.0,Available
+Volvo XC60,21,SUV,170.0,Rented
+Toyota Innova MPV,22,MPV,100.0,Available
+Kia Carnival,23,MPV,140.0,Available
+Renault Kwid,24,Car,35.0,Rented
+Nissan Magnite,25,SUV,60.0,Available
+Mahindra XUV700,26,SUV,115.0,Available
+Mahindra Thar,27,SUV,130.0,Rented
+Hyundai Venue,28,SUV,65.0,Available
+Honda Amaze,29,Car,55.0,Available
+Skoda Slavia,30,Car,85.0,Rented
+Toyota Camry,31,Car,200.0,Available
+Lexus ES,32,Car,220.0,Rented
+Porsche Macan,33,SUV,300.0,Available
+Ferrari Roma,34,Sports Car,500.0,Rented
+Lamborghini Urus,35,SUV,600.0,Booked
+MG Hector,36,SUV,90.0,Available
+Citroen C5 Aircross,37,SUV,120.0,Rented
+Jeep Wrangler,38,SUV,190.0,Available
+Isuzu D-Max,39,Pickup,100.0,Rented
+Tata Tiago,40,Car,40.0,Available

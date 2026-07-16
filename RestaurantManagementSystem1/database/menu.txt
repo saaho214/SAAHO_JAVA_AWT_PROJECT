@@ -1,0 +1,3 @@
+Classic Burger,Mains,12.99
+Caesar Salad,Appetizers,8.5
+Iced Latte,Drinks,4.5

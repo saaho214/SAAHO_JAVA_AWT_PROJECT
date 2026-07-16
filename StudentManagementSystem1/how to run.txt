@@ -1,0 +1,4 @@
+run java awt / swing code in cmd : -
+step 1 : del *.class
+step 2 : javac *.java
+step 3 : java -cp . [filename].java

@@ -1,0 +1,32 @@
+admi2026,admin,admin,Admin
+saah2026,saaho,saaho,User
+U001,pass123,Aarav Sharma,User
+U002,pass123,Diya Patel,User
+U003,pass123,Rohan Singh,User
+U004,pass123,Ananya Gupta,User
+U005,pass123,Kabir Mehta,User
+U006,pass123,Isha Verma,User
+U007,pass123,Aditya Rao,User
+U008,pass123,Sneha Nair,User
+U009,pass123,Vivaan Joshi,User
+U010,pass123,Meera Iyer,User
+U011,pass123,Aryan Kapoor,User
+U012,pass123,Pooja Kulkarni,User
+U013,pass123,Rahul Desai,User
+U014,pass123,Neha Choudhary,User
+U015,pass123,Karan Malhotra,User
+U016,pass123,Ritika Sharma,User
+U017,pass123,Siddharth Jain,User
+U018,pass123,Nisha Yadav,User
+U019,pass123,Harsh Agarwal,User
+U020,pass123,Priya Mishra,Admin
+U021,pass123,Manav Arora,Admin
+U022,pass123,Aditi Saxena,Admin
+U023,pass123,Yash Thakur,Admin
+U024,pass123,Tanvi Bhosale,Admin
+U025,pass123,Om Prakash,Admin
+U026,pass123,Simran Kaur,Admin
+U027,pass123,Devansh Tiwari,Admin
+U028,pass123,Kavya Reddy,Admin
+U029,pass123,Arjun Das,Admin
+U030,admin123,System Admin,Admin
